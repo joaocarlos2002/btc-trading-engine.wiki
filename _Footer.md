@@ -3,7 +3,7 @@
 <div align="center">
 
 ---
-[![Java](https://img.shields.io/badge/Java-17+-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://adoptium.net/)
+[![Java](https://img.shields.io/badge/Java-25+-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://adoptium.net/)
 [![Binance](https://img.shields.io/badge/Binance-API-F0B90B?style=flat-square&logo=binance&logoColor=black)](https://binance.com)
 [![License](https://img.shields.io/badge/License-MIT-3DA639?style=flat-square)](LICENSE)
 [![Status](https://img.shields.io/badge/Status-Em_Desenvolvimento-FF6B6B?style=flat-square)](https://github.com/joaocarlos2002/btc-trading-engine)
