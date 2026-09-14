@@ -26,4 +26,6 @@ Aqui está a tabela com os links do ChatGPT removidos, mantendo a mesma estrutur
 | [Indicadores](indicadores)            | Indicadores |
 | [Indicadores Derivativos](indicadores-d)            | Indicadores |
 | [config](config)            | Configuração|
+| [Banco-de-dados](banco)            | banco de dados|
+
 |
