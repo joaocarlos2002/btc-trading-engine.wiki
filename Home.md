@@ -18,14 +18,4 @@ Aqui está a tabela com os links do ChatGPT removidos, mantendo a mesma estrutur
 | Área | Descrição |
 |------|-----------|
 | [Arquitetura](Arquitetura) | Estrutura do sistema e responsabilidades dos componentes |
-| [Dados de Mercado](Dados-de-Mercado) | WebSocket, eventos, candles e processamento de mercado |
-| [Estratégia](Estratégia) | Indicadores, sinais e lógica de decisão |
-| [Gerenciamento de Risco](Gerenciamento-de-Risco) | Validações e regras para controle das operações |
-| [Ordens](Ordens) | Criação, acompanhamento e ciclo de vida das ordens |
-| [Execução](Execução) | Fills, partial fills e confirmação de execução |
-| [Posições](Posições) | Controle de posições, saldo e exposição |
-| [P&L](P&L) | Cálculo e acompanhamento de lucro e prejuízo |
-| [Recuperação](Recuperação) | Reconexão, reconciliação e recuperação após falhas |
-| [Testes](Testes) | Testes unitários, integração e Testnet |
-| [Configuração](Configuração) | Variáveis de ambiente e configuração da aplicação |
-| [Desenvolvimento](Desenvolvimento) | Ambiente local, estrutura do projeto e fluxo de desenvolvimento |
+| [Regras trading](Regras trading) | Todas as regras do trading |
