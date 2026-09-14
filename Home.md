@@ -18,4 +18,4 @@ Aqui está a tabela com os links do ChatGPT removidos, mantendo a mesma estrutur
 | Área | Descrição |
 |------|-----------|
 | [Arquitetura](Arquitetura) | Estrutura do sistema e responsabilidades dos componentes |
-| [Regras trading](Regras trading) | Todas as regras do trading |
+| [Regras-trading](Regras-trading) | Todas as regras do trading |
