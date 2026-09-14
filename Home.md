@@ -22,6 +22,6 @@ Aqui está a tabela com os links do ChatGPT removidos, mantendo a mesma estrutur
 | [Regras-predição](Regras-predição)    | Todas as regras de predição|
 | [Regras-dados](Regras-dados)          | Todas as regras de dados |
 | [Regras-backtest](Regras-backtest)    | Todas as regras do backtest|
-| [Metricas](Metricas)           | Metricas de desempenho|
+| [Metricas](metricas)                  | Metricas de desempenho|
 
 |
