@@ -25,4 +25,5 @@ Aqui está a tabela com os links do ChatGPT removidos, mantendo a mesma estrutur
 | [Metricas](metricas)                  | Metricas de desempenho|
 | [Indicadores](indicadores)            | Indicadores |
 | [Indicadores Derivativos](indicadores-d)            | Indicadores |
+| [config](config)            | Configuração|
 |
